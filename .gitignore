@@ -1,0 +1,42 @@
+# Exclude subrepos
+crypto-payments-app/
+stellar/payment_terminal_soroban/
+
+# Exclude folders with sensitive content
+openairequest/
+
+# Sensitive files
+**/serviceAccountKey.json
+paymentterminal-rgb-firebase/serviceAccountKey.json
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Node modules
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+target/
+dist/
+build/
+
+# Logs
+*.log

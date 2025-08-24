@@ -1,0 +1,3 @@
+[submodule "pay-chiliz-spark"]
+	path = pay-chiliz-spark
+	url = https://github.com/bonusducks777/pay-chiliz-spark.git
